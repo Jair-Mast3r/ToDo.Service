@@ -1,0 +1,86 @@
+# .NET Core / 5+ / 10
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+*.sln.docstates
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+*.swp
+*~
+
+# Rider / IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish profiles
+**/Properties/PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+# Native AOT output
+**/app.exe
+**/app
+**/app.dll
+**/app.pdb
+**/app.runtimeconfig.json
+**/app.deps.json
+**/publish/*
+
+# User secrets & local config
+secrets.json
+appsettings.Development.json
+appsettings.*.Development.json
+
+# Coverage / Test tooling
+*.coverage
+*.coveragexml
+*.opencover.xml
+TestResults/
+.coverage/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Visual Studio private folder
+.vs/
+
+# IDE-only files
+Properties/launchSettings.json
